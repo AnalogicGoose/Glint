@@ -89,6 +89,6 @@ Drag Glint by its glass to move it, onto another screen too. Right-click an app,
 
 ## Credits
 
-The glass is [SparkGlass](https://github.com/AnalogicGoose/SparkGlass) (MIT). Fuzzy matching is by [nucleo](https://github.com/helix-editor/nucleo). Built with Rust and [windows-rs](https://github.com/microsoft/windows-rs).
+The glass is [SparkGlass](https://github.com/AnalogicGoose/SparkGlass) (by Analogic Goose). Fuzzy matching is by [nucleo](https://github.com/helix-editor/nucleo). Built with Rust and [windows-rs](https://github.com/microsoft/windows-rs).
 
-Glint is under the [MIT license](LICENSE).
+Glint is proprietary freeware — free to download and use under the [Glint License](LICENSE). All rights reserved.
