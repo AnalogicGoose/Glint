@@ -48,7 +48,7 @@ Press <kbd>Alt</kbd>+<kbd>Space</kbd>, type a few letters, and you're there.
 
 ## Get Glint
 
-**[Download Glint for Windows 11](https://github.com/AnalogicGoose/Glint-Downloads/releases/latest/download/Glint-Setup.exe)** and open it. It needs version 22H2 or later, and no administrator password.
+**[Download Glint for Windows 11](https://github.com/AnalogicGoose/Glint/releases/latest/download/Glint-Setup.exe)** and open it. It needs version 22H2 or later, and no administrator password.
 
 Glint waits in the tray, next to the clock. Right-click it there to change the shortcut, start it with Windows or pick a look.
 
