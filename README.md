@@ -50,8 +50,6 @@ Press <kbd>Alt</kbd>+<kbd>Space</kbd>, type a few letters, and you're there.
 
 **[Download Glint for Windows 11](https://github.com/AnalogicGoose/Glint-Downloads/releases/latest/download/Glint-Setup.exe)** and open it. It needs version 22H2 or later, and no administrator password.
 
-> The first release is on its way. The link works as soon as it is out.
-
 Glint waits in the tray, next to the clock. Right-click it there to change the shortcut, start it with Windows or pick a look.
 
 ### Windows will warn you
